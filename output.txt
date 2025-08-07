@@ -1,0 +1,9 @@
+
+Equation 1: a=1.0, b=-5.0, c=6.0
+Roots: 3.00, 2.00
+
+Equation 2: a=1.0, b=-3.0, c=-10.0
+Roots: 5.00, -2.00
+
+Equation 3: a=2.0, b=4.0, c=2.0
+Roots: -1.00, -1.00
