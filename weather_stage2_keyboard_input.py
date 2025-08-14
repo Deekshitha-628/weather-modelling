@@ -1,5 +1,5 @@
 import math
-1
+
 
 
 a = float(input("Enter value of a: "))
